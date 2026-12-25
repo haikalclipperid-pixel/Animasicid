@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffd8c5">
+  <meta name="description" content="Halaman resmi ANIMASIC. Konten seputar pembuatan animasi di TikTok.">
+  <title>ANIMASIC</title>
+  <style>
+    :root { --ink:#20242b; --green:#4d9b83; }
+    * { box-sizing:border-box }
+    body {
+      margin:0; min-height:100vh; color:var(--ink);
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+      background:linear-gradient(155deg,#ffe0cf 0%,#ffd3c2 58%,#f8c9b8 100%);
+    }
+    .page { width:min(100%,720px); margin:auto; padding:38px 18px 30px; }
+    .profile { text-align:center; padding:12px 8px 34px; }
+    .avatar {
+      width:116px;height:116px;border-radius:50%;margin:0 auto 18px;
+      display:grid;place-items:center;background:linear-gradient(135deg,#242a35,#68727c);
+      color:#fff;font-size:35px;font-weight:800;letter-spacing:-2px;
+      border:5px solid rgba(255,255,255,.85);box-shadow:0 8px 22px #8a5c4a33;
+    }
+    h1 { margin:0 0 8px;font-size:clamp(25px,5vw,34px); }
+    .handle { font-weight:750;font-size:19px;margin:0 0 12px; }
+    .bio { max-width:520px;margin:0 auto;color:#38343a;font-size:17px;line-height:1.55; }
+    .actions { margin:0 auto 30px;max-width:560px; }
+    .btn {
+      display:flex;align-items:center;justify-content:center;gap:9px;
+      min-height:56px;padding:13px 15px;border-radius:12px;text-decoration:none;
+      font-weight:750;font-size:16px;box-shadow:0 5px 13px #7b514022;
+      background:#20242b;color:white;transition:transform .15s ease;
+    }
+    .btn:hover { transform:translateY(-2px) }
+    .section-title { text-align:center;font-size:19px;margin:0 0 14px; }
+    .info {
+      background:rgba(255,255,255,.78);border:2px solid var(--green);
+      outline:5px solid rgba(255,255,255,.72);border-radius:5px;
+      padding:17px 18px;margin:0 4px 18px;line-height:1.55;
+    }
+    .info strong { display:block;margin-bottom:5px;font-size:17px; }
+    .info p { margin:0;color:#4b4548; }
+    .note { text-align:center;font-size:13px;color:#5f5556;line-height:1.5;margin:22px auto 0;max-width:540px; }
+    footer { text-align:center;margin-top:32px;padding:18px 8px;background:#fffaf7;font-weight:700;color:#4c5551; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="profile" aria-labelledby="profile-title">
+      <div class="avatar" aria-hidden="true">AC</div>
+      <h1 id="profile-title">ANIMASIC</h1>
+      <p class="handle">@animasiclippstd</p>
+      <p class="bio">Selamat datang! Di sini saya berbagi konten seputar pembuatan animasi. Kunjungi profil TikTok saya lewat tombol di bawah.</p>
+    </section>
+
+    <nav class="actions" aria-label="Tautan TikTok">
+      <a class="btn" href="https://www.tiktok.com/@animasiclippstd" target="_blank" rel="noopener noreferrer">
+        <span aria-hidden="true">♪</span> Kunjungi profil TikTok
+      </a>
+    </nav>
+
+    <h2 class="section-title">Informasi Akun</h2>
+    <section class="info">
+      <strong>Akun TikTok resmi</strong>
+      <p>Ini akun TikTok resmi saya: @animasiclippstd</p>
+    </section>
+    <section class="info">
+      <strong>Isi konten</strong>
+      <p>Video seputar pembuatan animasi.</p>
+    </section>
+
+    <p class="note">Ingin mengirim pesan? Buka profil TikTok saya. TikTok mungkin meminta Anda masuk, dan fitur pesan bergantung pada pengaturan privasi.</p>
+  </main>
+  <footer>ANIMASIC · Halaman tautan TikTok</footer>
+</body>
+</html>
